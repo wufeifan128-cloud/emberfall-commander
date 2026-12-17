@@ -132,7 +132,7 @@ globalThis.controller = {
       let goal = pickObjective(o.objectives, u.x, u.y);
       let halt = false;
       if (target && spec.gun.mode === "direct") {
-        const band = spec.gun.maxRange * (u.kind === "scout" ? 0.75 : 0.7);
+        const band = spec.gun.maxRange * (u.kind === "scout" ? 0.75 : 0.6);
         if (td <= band) {
           if (u.kind === "scout" && td < spec.gun.maxRange * 0.35) goal = [u.x * 2 - target.x, u.y * 2 - target.y];
           else halt = true;
